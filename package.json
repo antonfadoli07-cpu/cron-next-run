@@ -1,0 +1,1 @@
+{"bin":{"cron-next-run":"src/cli.js"},"description":"Parse, explain, sanity-check and compute next runs for 5-field cron expressions. Zero dependencies.","engines":{"node":">=18"},"license":"MIT","main":"src/cron.js","name":"cron-next-run","scripts":{"test":"node --test"},"type":"commonjs","version":"1.0.0"}
